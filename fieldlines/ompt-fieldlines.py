@@ -1,0 +1,17 @@
+setDefaultSurfaceMethod("QUICKSES")
+setMouseMoveSpeed(4.000)
+setMouseScrollSpeed(1.500)
+changeRotationSpeed(30.000)
+setSurfaceAOEnabled(True)
+setSurfaceAOMode("baked")
+setCartoonShape(6.5, 1, 0.2, 0.8, 0.42, 0, 0)
+setSurfaceAOEnabled(False)
+setSurfaceAOMode("ssao")
+setSSAOIntensity(2.6)
+load(filePath="/Users/baaden/Desktop/f/ompt.pdb", readHetm=True, forceDSSP=False, showDefaultRep=True, center=False, modelsAsTraj=True, forceStructureType=-1)
+loadDXmap("ompt", "/Users/baaden/Desktop/f/ompt.dx")
+showSelection("all_ompt", "fl")
+
+setStructurePositionRotation("ompt", Vector3(0.0000, 0.0000, 0.0000), Vector3(0.0000, 0.0000, 0.0000))
+#Save parent position
+setMolParentTransform( Vector3(4.0225, 5.4628, 3.4463), Vector3(0.1000, 0.1000, 0.1000), Vector3(80.7669, 118.3742, 121.7523), Vector3(0.0000, 0.0000, 7.3959) )

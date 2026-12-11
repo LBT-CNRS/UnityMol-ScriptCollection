@@ -1,0 +1,9 @@
+#+TITLE: Fieldlines demo setup
+A simple example of the OmpT outer membrane enzyme's fieldlines as
+published in Yubo Zhang, Marc Baaden. Molecular Insights into
+Substrate Binding of the Outer Membrane Enzyme OmpT. Catalysts, 2023,
+13 (2), pp.214. The case is also discussed in my French blog [[https://www.baaden.ibpc.fr/v2/fr/blogfr_files/ompt-apbs.html][about
+understanding biological function]] and illustrated in this [[https://www.youtube.com/watch?v=aFbD4MRA21A][YouTube
+video]].
+
+Load the =ompt-fieldlines.py= script into UnityMol to test it yourself.
