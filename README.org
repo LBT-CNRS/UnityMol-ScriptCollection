@@ -3,6 +3,12 @@ A collection of useful and instructive scripts
 
 * Overview
 
+** Subdirectory =fieldlines=
+
+| Filename          | Description                                 |
+|-------------------+---------------------------------------------|
+| =ompt-fieldlines.py=  | A simple fieldlines demo with the OmpT enzyme |
+
 ** Subdirectory =vr=
 
 | Filename          | Description                                 |
